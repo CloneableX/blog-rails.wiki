@@ -1,7 +1,7 @@
 ## Entity
 
-![class.jpg](https://i.loli.net/2021/02/21/SYlN6FpQZcoTADu.jpg)
+![class.jpg](https://i.loli.net/2021/02/23/Mch5pWnAeTw3rfZ.jpg)
 
 ## Progress
 
-![progress.jpg](https://i.loli.net/2021/02/16/hICSROZ9g357fQD.jpg)
+![progress.jpg](https://i.loli.net/2021/02/23/x2nRM1DPIBJlm3p.jpg)
