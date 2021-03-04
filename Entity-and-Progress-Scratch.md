@@ -1,6 +1,6 @@
 ## Entity
 
-![class.jpg](https://i.loli.net/2021/02/23/Mch5pWnAeTw3rfZ.jpg)
+![class.jpg](./images/class-class.svg)
 
 ## Progress
 
